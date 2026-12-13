@@ -1,8 +1,13 @@
+# Global.
+sandbox/
+ig.*
+
 # Rust.
-!/**/
-!*.*
 target/
 Cargo.lock
+
+# c
+c/*.exe
 
 # TypeScript.
 *.*.map
@@ -13,19 +18,12 @@ node_modules/
 package-lock.json
 typescript/**/*.js
 
-# Global.
-sandbox/
-ig.*
-
 # GraphQL
 graphql/node_modules/
 !graphql/package-lock.json
 
 # Vue
 !./vue/*/*.js
-
-# c
-c/*.exe
 
 # VSCode
 .vscode/
